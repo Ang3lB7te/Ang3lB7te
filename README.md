@@ -8,10 +8,14 @@ Systems dni
 
 kins are good to int
 
-current fandoms are: Forsaken, blocktales, phighting, classof09, FNAF,Undertale/Deltarune
+current fandoms are: Forsaken, blocktales, phighting, classof09, FNAF,Undertale/Deltarune, FNAF, whatever was popular in 2014 and up
 
 Games I like: Minecraft, the skate games, anything Roblox horror adjacent, mewgenics, mirrors edge
 
 1xdoe enthusiast mainly but other ships are fine given they are legal
 
 C+H always fine
+
+top kins or characters I relate to since I'm tired of explaining myself to others: Nichole (class09), 1x1x1x1 (forsaken/general Roblox media) HImiko toga (mha) 
+
+make of that what you will, or fuck off 
