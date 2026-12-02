@@ -4,7 +4,7 @@ Big dni if you're friends with awe-someG/Axercist/ID-8024779 · ㅤ or jesskosh,
 
 I like to talk,, I am just bad at initiating at first
 
-Systems dni
+Systems dni ever
 
 kins are good to int
 
