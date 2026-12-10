@@ -8,11 +8,7 @@ Systems dni ever
 
 kins are good to int
 
-current fandoms are: Forsaken, blocktales, phighting, classof09, FNAF,Undertale/Deltarune, FNAF, Homestuck whatever was popular in 2014 and up
-
-Games I like: Minecraft, the skate games, anything Roblox horror adjacent, mewgenics, mirrors edge, black desert
-
-1xdoe enthusiast mainly but other ships are fine given they are legal
+1xdoe enthusiast mainly, but other ships are fine given they are legal
 
 C+H always fine
 
