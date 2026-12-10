@@ -12,3 +12,4 @@ kins are good to int
 
 C+H always fine
 
+dni if you're sensitive to brash humor/have a mile long bfiy list
