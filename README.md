@@ -8,6 +8,8 @@ Systems dni ever
 
 kins are good to int
 
+Mainly into Roblox, Minecraft, black desert, ect
+
 1xdoe enthusiast mainly, but other ships are fine given they are legal
 
 C+H always fine
