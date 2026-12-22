@@ -4,6 +4,10 @@ Big dni if you're friends with awe-someG/Axercist/ID-8024779 · ㅤ or jesskosh,
 
 I like to talk,, I am just bad at initiating at first
 
+Systems/DID dni ever
+
+kins are okay to int
+
 Mainly into Roblox, Minecraft, Phighting, Forsaken, horror/physiological games  
 
 1xdoe enthusiast mainly, but other ships are fine given they are legal
