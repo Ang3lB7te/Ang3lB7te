@@ -8,7 +8,7 @@ Systems/DID dni ever
 
 kins are okay to int
 
-Mainly into Roblox, Minecraft, Phighting, Forsaken, horror/physiological games  
+Mainly into Roblox, Minecraft, Phighting, Forsaken, horror/physiological games, omori, Stardew valley, mlp g4
 
 1xdoe enthusiast mainly, but other ships are fine given they are legal
 
